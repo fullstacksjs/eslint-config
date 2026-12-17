@@ -27,7 +27,7 @@ const testPackages = ['jest', 'vitest', 'cypress', '@playwright/test'];
 /**
  * @typedef {import('eslint').Linter.Config} Config
  * @typedef {import('./types').Options} Options
- * /
+ */
 
 /** @type {Options} */
 const defaultOptions = {

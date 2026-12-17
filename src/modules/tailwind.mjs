@@ -5,12 +5,12 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
 
 /**
  * @param { import('../types').Options } options
- * @return { Promise<import('eslint').Linter.Config> }
+ * @return { import('eslint').Linter.Config }
  */
 async function tailwind(options = {}) {
   const plugin = await import('eslint-plugin-better-tailwindcss');
   const isObject = typeof options.tailwind === 'object';
-  const overrides = objectOrEmpty(options.tailwind.overrides);
+  const overrides = objectOrEmpty(options.tailwind?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const tailwindConfig = {

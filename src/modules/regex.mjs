@@ -6,11 +6,11 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
 
 /**
  * @param { import('../types').Options } options
- * @return { Promise<import('eslint').Linter.Config> }
+ * @return { import('eslint').Linter.Config }
  */
 function regex(options = {}) {
   const isObject = typeof options.regex === 'object';
-  const overrides = objectOrEmpty(options.regex.overrides);
+  const overrides = objectOrEmpty(options.regex?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const regexConfig = {

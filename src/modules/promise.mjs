@@ -6,10 +6,10 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
 
 /**
  * @param { import('../types').Options } options
- * @return { Promise<import('eslint').Linter.Config> }
+ * @return { import('eslint').Linter.Config }
  */
 function promise(options = {}) {
-  const overrides = objectOrEmpty(options.promise.overrides);
+  const overrides = objectOrEmpty(options.promise?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const promiseConfig = {

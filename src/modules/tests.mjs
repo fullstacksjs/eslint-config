@@ -12,7 +12,7 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
  */
 
 function tests(options = {}) {
-  const overrides = objectOrEmpty(options.test.overrides);
+  const overrides = objectOrEmpty(options.test?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const testsConfug = {

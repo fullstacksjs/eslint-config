@@ -15,7 +15,7 @@ const allExtensionNames = allExtensions.map(ext => ext.slice(1));
  */
 function imports(options = {}) {
   const isObject = typeof options.import === 'object';
-  const overrides = objectOrEmpty(options.import.overrides);
+  const overrides = objectOrEmpty(options.import?.overrides);
   const extensionsMode = options.import.extensions ?? 'never';
 
   /** @type { import('eslint/config').ConfigObject } */
