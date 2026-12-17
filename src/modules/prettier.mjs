@@ -5,10 +5,10 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
 
 /**
  * @param { import('../types').Options } options
- * @return { Promise<import('eslint').Linter.Config> }
+ * @return { import('eslint').Linter.Config }
  */
 function prettier(options = {}) {
-  const overrides = objectOrEmpty(options.prettier.overrides);
+  const overrides = objectOrEmpty(options.prettier?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const prettierConfig = {

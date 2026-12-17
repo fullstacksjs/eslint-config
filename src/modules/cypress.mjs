@@ -9,7 +9,7 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
  * @return { import('eslint').Linter.Config }
  */
 function cypress(options = {}) {
-  const overrides = objectOrEmpty(options.cypress.overrides);
+  const overrides = objectOrEmpty(options.cypress?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const cypressConfig = {
