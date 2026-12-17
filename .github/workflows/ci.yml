@@ -29,3 +29,4 @@ jobs:
       - run: vp run spell
       - run: vp test run src
       - run: vp run check:rules
+      - run: vp pack
