@@ -36,7 +36,7 @@ export default defineConfig({
 Automatic module detection enables ESLint plugins based on the dependencies listed in your `package.json`. It scans your project to identify
 which tools you're using, and then activates the corresponding ESLint plugins accordingly.
 
-For example, if your `package.json` includes `vitest` as a dependency, the configuration will automatically enable `eslint-plugin-vitest`
+For example, if your `package.json` includes `vitest` as a dependency, the configuration will automatically enable `@vitest/eslint-plugin`
 for you. (You don't need to install the plugin itself)
 
 ### Modules API
@@ -46,25 +46,25 @@ modules.
 
 ```typescript
 interface Options {
-  base?: boolean | ‌ConfigWithOverrides; // controls base
-  promise?: boolean | ‌ConfigWithOverrides; // controls promise
-  stylistic?: boolean | ‌ConfigWithOverrides; // controls stylistic
+  base?: boolean | ConfigWithOverrides; // controls base
+  promise?: boolean | ConfigWithOverrides; // controls promise
+  stylistic?: boolean | ConfigWithOverrides; // controls stylistic
   react?: boolean | ReactOptions; // controls react, react-hooks, jsx-a11y-x plugins
   typescript?: boolean | TypeScriptOptions; // https://typescript-eslint.io/packages/parser#configuration
-  node?: boolean | ‌ConfigWithOverrides; // controls node plugin
-  sort?: boolean | ‌ConfigWithOverrides; // controls perfectionist plugin
+  node?: boolean | ConfigWithOverrides; // controls node plugin
+  sort?: boolean | ConfigWithOverrides; // controls perfectionist plugin
   strict?: boolean; // controls strict rules
   import?: boolean | ImportOptions; // controls import plugin
   esm?: boolean; // deprecated, has no effect; use import.extensions instead. Will be removed in the next major version
-  test?: boolean | ‌ConfigWithOverrides; // controls test formatting plugin
-  jest?: boolean | ‌ConfigWithOverrides; // controls jest plugin
-  vitest?: boolean | ‌ConfigWithOverrides; // controls vitest plugin
-  cypress?: boolean | ‌ConfigWithOverrides; // controls cypress plugin
-  playwright?: boolean | ‌ConfigWithOverrides; // controls playwright plugin
-  storybook?: boolean | ‌ConfigWithOverrides; // controls storybook plugin
+  test?: boolean | ConfigWithOverrides; // controls test formatting plugin
+  jest?: boolean | ConfigWithOverrides; // controls jest plugin
+  vitest?: boolean | ConfigWithOverrides; // controls vitest plugin
+  cypress?: boolean | ConfigWithOverrides; // controls cypress plugin
+  playwright?: boolean | ConfigWithOverrides; // controls playwright plugin
+  storybook?: boolean | ConfigWithOverrides; // controls storybook plugin
   tailwind?: false | TailwindOptions; // controls tailwindcss plugin
-  next?: boolean | ‌ConfigWithOverrides; // controls next plugin
-  prettier?: boolean | ‌ConfigWithOverrides; // controls prettier plugin
+  next?: boolean | ConfigWithOverrides; // controls next plugin
+  prettier?: boolean | ConfigWithOverrides; // controls prettier plugin
   disableExpensiveRules?: boolean; // controls expensive rules
   gitignore?: false | string; // automatically ignore paths from .gitignore
   regex?: boolean | RegexOptions; // controls regexp plugin
