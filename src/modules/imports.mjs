@@ -66,6 +66,7 @@ function imports(options = {}) {
       'import/no-relative-packages': 'error',
       'import/no-rename-default': 'off',
       'import/no-self-import': 'error',
+      'import/no-self-package-import': 'error',
       'import/no-unresolved': ['error', { caseSensitiveStrict: true }],
       'import/no-useless-path-segments': 'warn',
       'import/no-webpack-loader-syntax': 'error',

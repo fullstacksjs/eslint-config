@@ -133,6 +133,7 @@ function react(options = {}) {
 
       '@eslint-react/rules-of-hooks': 'error',
       '@eslint-react/exhaustive-deps': 'error',
+      '@eslint-react/unstable-exhaustive-deps': 'off', // Duplicate of exhaustive-deps
       '@eslint-react/error-boundaries': 'error',
       '@eslint-react/globals': 'error',
       '@eslint-react/immutability': 'error',
