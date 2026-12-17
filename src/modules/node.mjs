@@ -53,6 +53,7 @@ function node(options = {}) {
       'n/prefer-promises/dns': 'warn',
       'n/prefer-promises/fs': 'warn',
       'n/process-exit-as-throw': 'error',
+      'n/require-child-process-timeout': 'error',
 
       // Disabled
       'n/prefer-global/process': 'off',
