@@ -1,4 +1,5 @@
 import { mergeConfigs } from 'eslint-flat-config-utils';
+import plugin from 'eslint-plugin-better-tailwindcss';
 
 import { predicate, strict } from '../utils/conditions.mjs';
 import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
@@ -7,15 +8,14 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
  * @param { import('../types').Options } options
  * @return { import('eslint').Linter.Config }
  */
-async function tailwind(options = {}) {
-  const plugin = await import('eslint-plugin-better-tailwindcss');
+function tailwind(options = {}) {
   const isObject = typeof options.tailwind === 'object';
   const overrides = objectOrEmpty(options.tailwind?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const tailwindConfig = {
     name: 'tailwind',
-    plugins: { 'better-tailwindcss': plugin.default ?? plugin },
+    plugins: { 'better-tailwindcss': plugin },
     settings: {
       'better-tailwindcss': {
         ...predicate(isObject && 'entryPoint' in options.tailwind, {
