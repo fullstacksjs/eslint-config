@@ -18,7 +18,7 @@ function react(options = {}) {
   const isVite = isPackageListed('vite') || isPackageListed('vite-plus');
   const projectService = options.typescript && options.typescript.tsconfigRootDir && options.typescript.projectService;
   const isObject = typeof options.react === 'object';
-  const overrides = objectOrEmpty(options.react.overrides);
+  const overrides = objectOrEmpty(options.react?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const reactConfig = {
@@ -133,6 +133,7 @@ function react(options = {}) {
 
       '@eslint-react/rules-of-hooks': 'error',
       '@eslint-react/exhaustive-deps': 'error',
+      '@eslint-react/unstable-exhaustive-deps': 'off', // Duplicate of exhaustive-deps
       '@eslint-react/error-boundaries': 'error',
       '@eslint-react/globals': 'error',
       '@eslint-react/immutability': 'error',
@@ -214,7 +215,7 @@ function react(options = {}) {
     },
   };
 
-  // Listed first so that `options.react.overrides` still takes precedence over the type-aware rules.
+  // Listed first so that `options.react?.overrides` still takes precedence over the type-aware rules.
   return [...(projectService ? [reactTypeAwareConfig] : []), mergeConfigs(reactConfig, overrides)];
 }
 

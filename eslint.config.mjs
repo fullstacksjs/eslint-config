@@ -19,7 +19,7 @@ export default defineConfig(
     prettier: false,
     typescript: {
       projectService: {
-        allowDefaultProject: ['src/types/index.d.ts', 'src/types/modules/*.d.ts', 'tests/ts.ts'],
+        allowDefaultProject: ['src/types/index.d.ts', 'src/types/modules/*.d.ts', 'fixtures/ts.ts'],
       },
     },
     tailwind: false,
@@ -33,7 +33,7 @@ export default defineConfig(
     },
   },
   {
-    files: ['tests/**/*.js', 'tests/**/*.ts'],
+    files: ['fixtures/**/*.js', 'fixtures/**/*.ts'],
     rules: {
       'no-console': 'off',
     },

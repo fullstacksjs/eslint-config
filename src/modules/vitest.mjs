@@ -9,7 +9,7 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
  * @return { import('eslint').Linter.Config }
  */
 function vitest(options = {}) {
-  const overrides = objectOrEmpty(options.vitest.overrides);
+  const overrides = objectOrEmpty(options.vitest?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const vitestConfig = {

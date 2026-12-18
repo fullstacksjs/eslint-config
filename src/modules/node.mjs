@@ -9,7 +9,7 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
  * @return { import('eslint').Linter.Config }
  */
 function node(options = {}) {
-  const overrides = objectOrEmpty(options.node.overrides);
+  const overrides = objectOrEmpty(options.node?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const nodeConfig = {
@@ -53,6 +53,7 @@ function node(options = {}) {
       'n/prefer-promises/dns': 'warn',
       'n/prefer-promises/fs': 'warn',
       'n/process-exit-as-throw': 'error',
+      'n/require-child-process-timeout': 'error',
 
       // Disabled
       'n/prefer-global/process': 'off',

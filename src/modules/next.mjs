@@ -8,7 +8,7 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
  * @return { import('eslint').Linter.Config }
  */
 function next(options = {}) {
-  const overrides = objectOrEmpty(options.next.overrides);
+  const overrides = objectOrEmpty(options.next?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const nextConfig = {

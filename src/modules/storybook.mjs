@@ -6,10 +6,10 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
 
 /**
  * @param { import('../types').Options } options
- * @return { Promise<import('eslint').Linter.Config> }
+ * @return { import('eslint').Linter.Config }
  */
 function storybook(options = {}) {
-  const overrides = objectOrEmpty(options.storybook.overrides);
+  const overrides = objectOrEmpty(options.storybook?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const storybookConfig = {
@@ -31,8 +31,8 @@ function storybook(options = {}) {
       'storybook/use-storybook-testing-library': 'error',
 
       'storybook/csf-component': 'warn',
-      'storybook/meta-inline-properties': 'off',
       'storybook/no-stories-of': 'warn',
+      'storybook/static-csf-properties': 'error',
       'storybook/no-title-property-in-meta': 'off',
 
       // Conflicts

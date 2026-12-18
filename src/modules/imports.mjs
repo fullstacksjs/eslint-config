@@ -15,7 +15,7 @@ const allExtensionNames = allExtensions.map(ext => ext.slice(1));
  */
 function imports(options = {}) {
   const isObject = typeof options.import === 'object';
-  const overrides = objectOrEmpty(options.import.overrides);
+  const overrides = objectOrEmpty(options.import?.overrides);
   const extensionsMode = options.import.extensions ?? 'never';
 
   /** @type { import('eslint/config').ConfigObject } */
@@ -66,6 +66,7 @@ function imports(options = {}) {
       'import/no-relative-packages': 'error',
       'import/no-rename-default': 'off',
       'import/no-self-import': 'error',
+      'import/no-self-package-import': 'error',
       'import/no-unresolved': ['error', { caseSensitiveStrict: true }],
       'import/no-useless-path-segments': 'warn',
       'import/no-webpack-loader-syntax': 'error',

@@ -10,7 +10,7 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
  * @return { import('eslint').Linter.Config[] } */
 function jest(options = {}) {
   const projectService = options.typescript && options.typescript.tsconfigRootDir && options.typescript.projectService;
-  const overrides = objectOrEmpty(options.jest.overrides);
+  const overrides = objectOrEmpty(options.jest?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const jestTypeAwareConfig = {

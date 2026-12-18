@@ -68,7 +68,7 @@ export interface Options extends Linter.Config {
    */
   esm?: boolean;
   /**
-   * Controls [test plugin](https://www.npmjs.com/package/eslint-plugin-jest-formatting).
+   * Controls shared test rules (uses [Vitest plugin](https://www.npmjs.com/package/@vitest/eslint-plugin) for formatting).
    * @default true - If you have one of `jest`, `vitest`, `cypress`, `@playwright/test` in your dependencies.
    */
   test?: boolean | ConfigWithOverrides;
@@ -78,7 +78,7 @@ export interface Options extends Linter.Config {
    */
   jest?: boolean | ConfigWithOverrides;
   /**
-   * Controls [Vitest plugin](https://www.npmjs.com/package/eslint-plugin-vitest).
+   * Controls [Vitest plugin](https://www.npmjs.com/package/@vitest/eslint-plugin).
    * @default true - If you have `vitest` in your dependencies.
    */
   vitest?: boolean | ConfigWithOverrides;

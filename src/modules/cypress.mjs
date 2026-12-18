@@ -9,7 +9,7 @@ import { objectOrEmpty } from '../utils/objectOrEmpty.mjs';
  * @return { import('eslint').Linter.Config }
  */
 function cypress(options = {}) {
-  const overrides = objectOrEmpty(options.cypress.overrides);
+  const overrides = objectOrEmpty(options.cypress?.overrides);
 
   /** @type { import('eslint/config').ConfigObject } */
   const cypressConfig = {
@@ -30,7 +30,9 @@ function cypress(options = {}) {
       'cypress/no-debug': 'warn',
       'cypress/no-force': 'warn',
       'cypress/no-pause': 'error',
+      'cypress/no-unnecessary-assertions': 'error',
       'cypress/no-unnecessary-waiting': 'error',
+      'cypress/prefer-cypress-actions': 'error',
       'cypress/require-data-selectors': 'off',
       'cypress/unsafe-to-chain-command': 'error',
       'cypress/no-chained-get': 'error',
