@@ -31,8 +31,8 @@ function storybook(options = {}) {
       'storybook/use-storybook-testing-library': 'error',
 
       'storybook/csf-component': 'warn',
-      'storybook/meta-inline-properties': 'off',
       'storybook/no-stories-of': 'warn',
+      'storybook/static-csf-properties': 'error',
       'storybook/no-title-property-in-meta': 'off',
 
       // Conflicts
