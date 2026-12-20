@@ -97,7 +97,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "24.22.2",
+      "version": "26.15.1",
       "onFail": "download"
     }
   },
